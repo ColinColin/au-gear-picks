@@ -302,4 +302,77 @@ main {
 .prose h2 {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size:
+  font-size: 1.35rem;
+  margin-top: 2rem;
+}
+
+.prose p { color: #44403c; }
+.prose a { color: var(--accent); }
+
+/* Minimal Footer */
+footer {
+  background: var(--surface-alt);
+  border-top: 1px solid var(--border);
+  padding: 2.25rem 1.5rem 1.75rem;
+  margin-top: 4rem;
+}
+
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.footer-brand {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+.footer-note {
+  font-size: 0.68rem;
+  line-height: 1.5;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0;
+}
+
+.footer-note strong {
+  font-weight: 600;
+  color: #57534e;
+}
+
+.footer-note:last-child {
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
