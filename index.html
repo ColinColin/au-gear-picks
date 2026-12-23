@@ -1,1 +1,107 @@
-﻿<!doctype html><html><body><h1>Site Online</h1></body></html>
+﻿<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hot TopPicks — Curated Tech &amp; Home Finds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    As an Amazon Associate I earn from qualifying purchases &middot; Curated for Australia
+  </div>
+
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Hot TopPicks</a>
+      <nav class="nav-links">
+        <a href="#picks" class="active">Picks</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Curated Tech &amp; Home</div>
+      <h1>Thoughtful picks for modern Australian living.</h1>
+      <p>A minimalist edit of standout tech accessories and home essentials worth adding to your space.</p>
+      <a class="hero-btn" href="#picks">Browse Picks</a>
+    </div>
+  </section>
+
+  <main id="picks">
+    <div class="section-header">
+      <h2>Latest Picks</h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="tech">Tech</button>
+        <button class="filter-btn" data-filter="home">Home</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="product-grid">
+      <!-- PRODUCTS_START -->
+      <article class="product-card" data-category="tech">
+        <div class="product-visual">
+          <span class="tag-badge">Sample</span>
+          <span class="monogram">Desk &amp; Tech</span>
+        </div>
+        <div class="product-meta">
+          <span class="product-category">Tech</span>
+          <h3 class="product-title">Minimalist Desk Essential</h3>
+          <p class="product-blurb">Clean cable management and compact footprint for clutter-free workspaces.</p>
+          <a class="btn-link" href="#picks" rel="sponsored noopener">Check Price on Amazon AU</a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="home">
+        <div class="product-visual">
+          <span class="tag-badge">Sample</span>
+          <span class="monogram">Home &amp; Living</span>
+        </div>
+        <div class="product-meta">
+          <span class="product-category">Home</span>
+          <h3 class="product-title">Everyday Home Upgrade</h3>
+          <p class="product-blurb">Practical, understated design that blends seamlessly into modern interiors.</p>
+          <a class="btn-link" href="#picks" rel="sponsored noopener">Check Price on Amazon AU</a>
+        </div>
+      </article>
+      <!-- PRODUCTS_END -->
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">Hot TopPicks</div>
+      <div class="footer-links">
+        <a href="index.html">Picks</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy &amp; Disclosure</a>
+      </div>
+      <p class="footer-note">
+        <strong>Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Product prices and availability change regularly—always confirm current details directly on Amazon AU.
+      </p>
+      <p class="footer-note">&copy; 2026 Hot TopPicks</p>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.product-card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        cards.forEach(card => {
+          card.style.display = (f === 'all' || card.dataset.category === f) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
